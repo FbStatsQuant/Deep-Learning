@@ -1,10 +1,3 @@
----
-title: "Year 2 Outlook: Reinforcement Learning, Frontier AI Systems & Bayesian AI"
-author: "Felipe Bedoya"
-date: "2026-12-30"
-output: html_document
----
-
 # Year 2 Outlook (Post-Week-50): RL, Frontier AI & Bayesian AI
 
 High-level sketch of the phase following the 50-week ML & DL Mastery Curriculum—bridging foundational deep learning into **Reinforcement Learning**, **how modern frontier AI systems are built**, and a **Bayesian AI research agenda** for an academic career in Statistics.
